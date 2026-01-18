@@ -1,0 +1,47 @@
+.link {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  gap: 8px;
+}
+
+.orange {
+  color: var(--text-orange);
+}
+
+.grey {
+  color: var(--text-main-black);
+}
+
+.label {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 150%;
+  text-align: center;
+}
+
+.badge {
+  position: absolute;
+  top: -4px;
+  right: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 11px;
+  height: 11px;
+  background-color: var(--bg-orange);
+  border-radius: 4px;
+  color: var(--text-white);
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 150%;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .link {
+    gap: 4px;
+  }
+}

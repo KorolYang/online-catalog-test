@@ -1,0 +1,58 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--box-shadow-2);
+  height: 349px;
+  border-radius: 4px;
+  width: 100%;
+  max-width: 272px;
+  padding: 12px;
+  background-color: #fff;
+}
+
+.image {
+  width: 100%;
+  height: 160px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  background: var(--skeleton-bg);
+  animation: shimmer 1.4s infinite linear;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.title {
+  height: 16px;
+  width: 80%;
+  border-radius: 4px;
+  background: var(--skeleton-bg);
+  animation: shimmer 1.4s infinite linear;
+}
+
+.price {
+  height: 14px;
+  width: 50%;
+  border-radius: 4px;
+  background: var(--skeleton-bg);
+  animation: shimmer 1.4s infinite linear;
+}
+
+.actions {
+  height: 36px;
+  margin-top: 12px;
+  border-radius: 4px;
+  background: var(--skeleton-bg);
+  animation: shimmer 1.4s infinite linear;
+}
+
+.image,
+.title,
+.price,
+.actions {
+  background-size: 400px 100%;
+}

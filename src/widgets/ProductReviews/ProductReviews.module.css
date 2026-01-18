@@ -1,0 +1,57 @@
+.reviews {
+  margin-top: 120px;
+  margin-bottom: 120px;
+}
+
+.title {
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 150%;
+  color: var(--text-main-black);
+  margin-bottom: 32px;
+}
+
+.reviewsBlock {
+  display: flex;
+  gap: 144px;
+}
+
+.right {
+  width: 100%;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 100%;
+  max-height: 430px;
+  overflow-y: auto;
+  margin-bottom: 32px;
+}
+
+@media (max-width: 1024px) {
+  .reviewsBlock {
+    gap: 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .reviewsBlock {
+    gap: 32px;
+  }
+}
+
+@media (max-width: 550px) {
+  .reviewsBlock {
+    flex-direction: column;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+
+  .list {
+    margin-bottom: 16px;
+  }
+}

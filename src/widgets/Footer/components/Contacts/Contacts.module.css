@@ -1,0 +1,20 @@
+.link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.number {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  color: var(--text-main-black);
+}
+
+@media (max-width: 650px) {
+.link{
+  position: absolute;
+  top: 0;
+  right: 16px;
+}
+}

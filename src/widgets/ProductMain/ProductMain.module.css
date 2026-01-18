@@ -1,0 +1,48 @@
+.productMain {
+  display: flex;
+  gap: 64px;
+  margin-bottom: 120px;
+}
+
+.left {
+  width: 55%;
+  height: 500px;
+}
+
+.right {
+  width: 40%;
+}
+
+@media (max-width: 1024px) {
+  .productMain {
+    gap: 30px;
+  }
+
+  .left {
+    width: 45%;
+    height: 370px;
+  }
+
+  .right {
+    width: 50%;
+  }
+}
+
+@media (max-width: 768px) {
+  .left {
+    width: 45%;
+    height: 250px;
+  }
+}
+
+@media (max-width: 650px) {
+  .productMain {
+    flex-direction: column;
+  }
+  .left {
+    width: 100%;
+  }
+  .right {
+    width: 100%;
+  }
+}

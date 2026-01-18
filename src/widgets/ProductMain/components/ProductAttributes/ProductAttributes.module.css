@@ -1,0 +1,30 @@
+.attributes {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  height: 26px;
+  color: var(--text-main-black);
+}
+
+.row:nth-child(odd) {
+  background-color: var(--bg-grey-300);
+}
+
+.label {
+  width: 50%;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 150%;
+}
+
+.value {
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 150%;
+}

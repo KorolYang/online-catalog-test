@@ -1,0 +1,18 @@
+.title {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 150%;
+  color: var(--text-main-black);
+  margin-bottom: 40px;
+}
+
+.slide {
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 550px) {
+  .title {
+    font-size: 20px;
+  }
+}

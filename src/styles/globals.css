@@ -1,0 +1,26 @@
+body {
+  font-family: var(--font-base), system-ui, sans-serif;
+}
+
+svg {
+  transition: var(--transition);
+}
+
+.container {
+  width: 100%;
+  max-width: 1288px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+}

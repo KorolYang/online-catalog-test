@@ -1,0 +1,20 @@
+.navigation {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .navigation {
+    margin-top: 24px;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .navigation button {
+    color: var(--text-main-black);
+  }
+  .navigation button:disabled{
+    color: var(--text-grey);
+  }
+}
+
+

@@ -1,0 +1,153 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--box-shadow-2);
+  height: 349px;
+  border-radius: 4px;
+  width: 100%;
+  max-width: 300px;
+  transition: var(--transition);
+}
+
+.card:hover {
+  box-shadow: var(--box-shadow-cart-hover);
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  height: 160px;
+  flex-shrink: 0;
+}
+
+.sale {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  min-width: 56px;
+  height: 32px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  background-color: var(--bg-orange);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  text-align: center;
+  color: var(--text-white);
+}
+
+.like {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  background-color: var(--bg-grey-300);
+  padding: 4px;
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.like:hover {
+  background-color: var(--bg-orange);
+}
+
+.like.active {
+  background-color: var(--bg-orange);
+}
+
+.like:hover .icon {
+  color: var(--text-white);
+}
+
+.icon.active {
+  color: var(--text-white);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 8px;
+  height: 100%;
+}
+
+.priceWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.priceWrapper p {
+  display: flex;
+  flex-direction: column;
+}
+
+.newPrice {
+  align-items: flex-start;
+}
+
+.oldPrice {
+  align-items: flex-end;
+}
+
+.newPrice .price {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 150%;
+  color: var(--text-main-black);
+}
+
+.oldPrice .price {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  color: var(--text-main-black);
+}
+
+.label {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 150%;
+  color: var(--text-grey);
+}
+
+.title {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  color: var(--text-main-black);
+  margin-bottom: auto;
+}
+
+.btnCart {
+  width: 100%;
+}
+
+@media (max-width: 500px) {
+  .card {
+    height: 337px;
+  }
+  .sale {
+    height: 30px;
+  }
+
+  .newPrice .price {
+    font-size: 14px;
+  }
+
+  .oldPrice .price {
+    font-size: 10px;
+  }
+
+  .label {
+    font-size: 10px;
+  }
+
+  .title {
+    font-size: 10px;
+  }
+}

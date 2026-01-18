@@ -1,0 +1,40 @@
+:root {
+  --font-base: var(--font-montserrat);
+
+  --text-main-black: #414141;
+  --text-white: #ffffff;
+  --text-grey: #8f8f8f;
+  --text-green: #00c784;
+  --text-disable: #ffffff99;
+  --text-orange: #ff6633;
+
+  --bg-white: #ffffff;
+  --bg-green: #00c784;
+  --bg-orange: #ff6633;
+  --bg-orange-2: #fcd5ba;
+  --bg-grey-300: #f3f2f1;
+  --bg-grey-200: #bfbfbf;
+  --bg-beige: #f9f4e2;
+
+  --border-green: #00c784;
+  --border-green-hover: #70c05b;
+
+  --box-shadow-1: 2px 4px 8px 0px #0000001a;
+  --box-shadow-2: 1px 2px 4px 0px #0000001a;
+  --box-shadow-3: 2px -4px 8px 0px #0000001a;
+  --box-shadow-cart-hover: 4px 8px 16px 0px #ff663333;
+  --box-shadow-search-hover: 4px 8px 16px 0px #70c05b33;
+
+  --transition: all 0.2s ease-in-out;
+
+  --skeleton-bg: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 37%, #f0f0f0 63%);
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: calc(200px + 100%) 0;
+  }
+}

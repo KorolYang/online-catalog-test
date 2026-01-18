@@ -1,0 +1,44 @@
+.summary {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 160px;
+  width: fit-content;
+  flex-shrink: 0;
+}
+
+.overall {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.value {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.text {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 150%;
+  color: var(--text-main-black);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 32px;
+}
+
+.count {
+  font-size: 14px;
+  color: var(--text-secondary);
+}

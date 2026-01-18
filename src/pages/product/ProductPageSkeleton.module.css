@@ -1,0 +1,80 @@
+.page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  
+  .breadcrumbs {
+    height: 16px;
+    width: 300px;
+    border-radius: 4px;
+    background: var(--skeleton-bg);
+    animation: shimmer 1.4s infinite linear;
+  }
+  
+  .main {
+    display: grid;
+    grid-template-columns: 420px 1fr;
+    gap: 32px;
+  }
+  
+  .gallery {
+    height: 420px;
+    border-radius: 8px;
+    background: var(--skeleton-bg);
+    animation: shimmer 1.4s infinite linear;
+  }
+  
+  .info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .title {
+    height: 28px;
+    width: 80%;
+    border-radius: 4px;
+    background: var(--skeleton-bg);
+    animation: shimmer 1.4s infinite linear;
+  }
+  
+  .rating {
+    height: 16px;
+    width: 120px;
+    border-radius: 4px;
+    background: var(--skeleton-bg);
+    animation: shimmer 1.4s infinite linear;
+  }
+  
+  .price {
+    height: 24px;
+    width: 200px;
+    border-radius: 4px;
+    background: var(--skeleton-bg);
+    animation: shimmer 1.4s infinite linear;
+  }
+  
+  .buttons {
+    height: 48px;
+    width: 100%;
+    border-radius: 8px;
+    background: var(--skeleton-bg);
+    animation: shimmer 1.4s infinite linear;
+  }
+  
+  .attributes {
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .attr {
+    height: 14px;
+    width: 60%;
+    border-radius: 4px;
+    background: var(--skeleton-bg);
+    animation: shimmer 1.4s infinite linear;
+  }
+  

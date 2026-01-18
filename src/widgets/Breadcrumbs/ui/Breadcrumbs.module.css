@@ -1,0 +1,44 @@
+.breadcrumb {
+  margin-bottom: 24px;
+}
+
+.list {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.item {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 150%;
+  color: var(--text-main-black);
+}
+
+.item:last-child {
+  color: var(--text-grey);
+}
+
+.separator svg {
+  color: var(--text-main-black);
+}
+
+@media (max-width: 768px) {
+  .breadcrumb {
+    margin-bottom: 16px;
+  }
+
+  .list {
+    gap: 8px;
+  }
+}
+
+@media (max-width: 360px) {
+  .list {
+    gap: 4px;
+  }
+
+  .item {
+    font-size: 10px;
+  }
+}

@@ -1,0 +1,27 @@
+.icon {
+  display: inline-block;
+  vertical-align: middle;
+  color: currentColor;
+  flex-shrink: 0;
+}
+
+.size-xs {
+  width: 13px;
+  height: 13px;
+}
+.size-s {
+  width: 16px;
+  height: 16px;
+}
+.size-m {
+  width: 24px;
+  height: 24px;
+}
+.size-l {
+  width: 32px;
+  height: 32px;
+}
+.size-xl {
+  width: 40px;
+  height: 40px;
+}
